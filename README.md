@@ -1,0 +1,2 @@
+# Madriddi-bot
+Algeria mama
